@@ -1,0 +1,11 @@
+[project]
+name = "personachat"
+version = "0.1.0"
+description = "A persona-driven Gradio chatbot powered by Azure OpenAI."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio>=5,<6",
+    "openai>=1,<2",
+    "python-dotenv>=1,<2",
+]
